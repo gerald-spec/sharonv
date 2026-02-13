@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sharon V • Wedding Officiant | Parma, Ohio</title>
+  <meta name="description" content="Personalized wedding ceremonies in Parma, Ohio and within 50 miles. Weddings, same-sex weddings, vow renewals, and optional Reiki sessions. $200 officiant service." />
+  <meta name="theme-color" content="#1F2933" />
+
+  <!-- Fonts (Option 2) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      /* Palette B */
+      --ink:#1F2933;
+      --porcelain:#FAF7F2;
+      --dusty-rose:#B98C88;
+      --warm-taupe:#A79B91;
+      --olive:#6E7B6B;
+
+      /* UI neutrals */
+      --text:#2B2B2B;
+      --muted:#6B6B6B;
+      --border:#E6DED6;
+      --card:#FFFFFF;
+
+      --radius:16px;
+      --shadow: 0 10px 28px rgba(31,41,51,.08);
+      --shadow-soft: 0 6px 18px rgba(31,41,51,.06);
+
+      --max: 1120px;
+    }
+
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
+    body{
+      margin:0;
+      font-family: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:var(--porcelain);
+      line-height:1.55;
+    }
+    a{ color:inherit; text-decoration:none; }
+    img{ max-width:100%; display:block; }
+
+    .container{ width:min(var(--max), calc(100% - 40px)); margin:0 auto; }
+
+    /* Header */
+    .header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(10px);
+      background: color-mix(in srgb, var(--porcelain) 85%, white 15%);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      padding:14px 0;
+    }
+    .brand{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+      min-width: 220px;
+    }
+    .brand strong{
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      letter-spacing:.2px;
+      color:var(--ink);
+      font-size: 22px;
+      line-height:1.1;
+    }
+    .brand span{
+      color:var(--muted);
+      font-size: 13px;
+    }
+    .navlinks{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .navlinks a:hover{ color:var(--ink); }
+
+    .navcta{ display:flex; gap:10px; align-items:center; }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight:600;
+      border:1.5px solid transparent;
+      cursor:pointer;
+      transition: transform .08s ease, background-color .15s ease, border-color .15s ease, color .15s ease;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .btn:active{ transform: translateY(1px); }
+    .btn-primary{
+      background: var(--ink);
+      color: var(--porcelain);
+      box-shadow: var(--shadow-soft);
+    }
+    .btn-primary:hover{ background: var(--dusty-rose); }
+    .btn-secondary{
+      background: transparent;
+      color: var(--ink);
+      border-color: color-mix(in srgb, var(--warm-taupe) 80%, var(--border) 20%);
+    }
+    .btn-secondary:hover{ background: color-mix(in srgb, var(--porcelain) 60%, var(--warm-taupe) 40%); }
+
+    /* Hero */
+    .hero{ padding: 42px 0 28px; }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 26px;
+      align-items:stretch;
+    }
+    .hero-card{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      min-height: 420px;
+    }
+    h1{
+      margin:0 0 10px;
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      color:var(--ink);
+      font-size: clamp(30px, 3.2vw, 44px);
+      line-height:1.1;
+      letter-spacing:.2px;
+    }
+    .subhead{
+      margin:0 0 18px;
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 58ch;
+    }
+    .badges{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin: 10px 0 22px;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--porcelain) 70%, white 30%);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .dot{
+      width:8px;height:8px;border-radius:999px;background:var(--olive);
+      box-shadow:0 0 0 4px color-mix(in srgb, var(--olive) 12%, transparent 88%);
+    }
+    .hero-actions{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top: 14px;
+    }
+    .microcopy{
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .meta span{
+      padding: 8px 10px;
+      border-radius: 999px;
+      border:1px solid var(--border);
+      background: color-mix(in srgb, var(--porcelain) 70%, white 30%);
+    }
+
+    /* Hero image (uses sample_wedding_hero.png) */
+    .hero-image{
+      border-radius: 22px;
+      overflow:hidden;
+      border:1px solid var(--border);
+      box-shadow: var(--shadow);
+      position:relative;
+      min-height: 420px;
+      display:flex;
+      align-items:stretch;
+      justify-content:stretch;
+      background: #fff;
+    }
+    .hero-image img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-image .overlay{
+      position:absolute;
+      left: 22px;
+      bottom: 22px;
+      background: rgba(255,255,255,.72);
+      border:1px solid var(--border);
+      padding: 14px 14px;
+      border-radius: 18px;
+      max-width: 420px;
+      backdrop-filter: blur(6px);
+    }
+    .hero-image .overlay strong{
+      display:block;
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      color: var(--ink);
+      font-size: 22px;
+      margin-bottom:6px;
+    }
+    .hero-image .overlay p{
+      margin:0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Sections */
+    section{ padding: 32px 0; }
+    .section-title{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:18px;
+      margin-bottom: 18px;
+    }
+    h2{
+      margin:0;
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      color: var(--ink);
+      font-size: clamp(24px, 2.3vw, 32px);
+      line-height:1.1;
+    }
+    .section-title p{
+      margin:0;
+      color: var(--muted);
+      max-width: 62ch;
+      font-size: 15px;
+    }
+
+    .grid{ display:grid; gap: 14px; }
+    .grid-4{ grid-template-columns: repeat(4, 1fr); }
+    .grid-3{ grid-template-columns: repeat(3, 1fr); }
+    .grid-2{ grid-template-columns: repeat(2, 1fr); }
+
+    .card{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow-soft);
+    }
+    .card h3{
+      margin:0 0 8px;
+      font-size: 16px;
+      color: var(--ink);
+      font-weight:600;
+    }
+    .card p{ margin:0; color: var(--muted); font-size: 14px; }
+
+    .checkline{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+    }
+    .check{
+      width:18px;height:18px;border-radius:6px;
+      background: color-mix(in srgb, var(--olive) 18%, white 82%);
+      border:1px solid color-mix(in srgb, var(--olive) 35%, var(--border) 65%);
+      position:relative;
+      flex:0 0 auto;
+      margin-top:2px;
+    }
+    .check:after{
+      content:"";
+      position:absolute;
+      left:4px; top:4px;
+      width:8px; height:5px;
+      border-left:2px solid var(--olive);
+      border-bottom:2px solid var(--olive);
+      transform: rotate(-45deg);
+    }
+
+    /* Pricing */
+    .price{
+      display:flex;
+      gap: 16px;
+      align-items:stretch;
+    }
+    .price .big{
+      flex: 1.2;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .price .aside{ flex: .8; }
+    .money{
+      font-family:"Cormorant Garamond", serif;
+      font-weight:700;
+      font-size: 40px;
+      color: var(--ink);
+      margin: 2px 0 6px;
+      line-height:1;
+    }
+
+    /* Reviews */
+    .reviews-note{
+      border-left: 4px solid var(--dusty-rose);
+      background: color-mix(in srgb, var(--porcelain) 70%, white 30%);
+      padding: 14px 14px;
+      border-radius: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      border:1px solid var(--border);
+    }
+    .quote{ font-style: italic; color: var(--text); }
+    .who{ margin-top: 10px; color: var(--muted); font-size: 13px; }
+
+    /* Image break sections */
+    .image-break{
+      padding: 18px 0 8px;
+    }
+    .image-break .frame{
+      border-radius: 22px;
+      overflow:hidden;
+      border:1px solid var(--border);
+      box-shadow: var(--shadow);
+      background: #fff;
+    }
+    .image-break img{
+      width:100%;
+      height: auto;
+      display:block;
+    }
+    .image-break .caption{
+      padding: 10px 14px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* How it works */
+    .steps{
+      counter-reset: step;
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .step{
+      position:relative;
+      padding: 18px;
+      border-radius: 20px;
+      background: var(--card);
+      border:1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+    .step:before{
+      counter-increment: step;
+      content: counter(step);
+      position:absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: color-mix(in srgb, var(--dusty-rose) 18%, white 82%);
+      border: 1px solid color-mix(in srgb, var(--dusty-rose) 30%, var(--border) 70%);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .step h3{
+      margin:0 0 6px;
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 600;
+      padding-right: 44px;
+    }
+    .step p{ margin:0; color: var(--muted); font-size: 14px; }
+
+    /* FAQ */
+    details{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-soft);
+    }
+    summary{
+      cursor:pointer;
+      font-weight:600;
+      color: var(--ink);
+      list-style:none;
+    }
+    summary::-webkit-details-marker{ display:none; }
+    details p{ margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+
+    /* CTA band */
+    .cta-band{ padding: 26px 0; }
+    .cta-wrap{
+      background:
+        radial-gradient(900px 380px at 0% 0%, rgba(185,140,136,.18), transparent 55%),
+        radial-gradient(800px 420px at 100% 100%, rgba(110,123,107,.16), transparent 55%),
+        linear-gradient(135deg, rgba(255,255,255,1), rgba(250,247,242,1));
+      border:1px solid var(--border);
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 18px;
+      flex-wrap:wrap;
+    }
+    .cta-wrap h2{ margin:0 0 6px; }
+    .cta-wrap p{ margin:0; color: var(--muted); }
+    .cta-actions{ display:flex; gap:10px; flex-wrap:wrap; }
+
+    /* Contact */
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1fr .8fr;
+      gap: 14px;
+      align-items:stretch;
+    }
+    form{ display:grid; gap: 10px; }
+    label{
+      display:block;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    input, textarea, select{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font: inherit;
+      color: var(--text);
+      outline: none;
+      transition: box-shadow .15s ease, border-color .15s ease;
+    }
+    input:focus, textarea:focus, select:focus{
+      border-color: color-mix(in srgb, var(--dusty-rose) 55%, var(--border) 45%);
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--dusty-rose) 18%, transparent 82%);
+    }
+    textarea{ min-height: 120px; resize: vertical; }
+    .form-row{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .hint{ color: var(--muted); font-size: 13px; margin-top: 8px; }
+    .mini{ font-size: 13px; color: var(--muted); }
+
+    .sidebox h3{ margin:0 0 10px; }
+    .list{ display:grid; gap: 10px; margin-top: 8px; }
+    .list .item{
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* About portrait */
+    .about-profile{
+      display:flex;
+      gap:14px;
+      align-items:flex-start;
+    }
+    .about-profile img{
+      width: 96px;
+      height: 96px;
+      border-radius: 999px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+      flex: 0 0 auto;
+    }
+    .about-profile .text p{
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Footer */
+    footer{
+      padding: 28px 0 90px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .foot{
+      display:flex;
+      justify-content:space-between;
+      gap: 16px;
+      flex-wrap:wrap;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    /* Mobile sticky bottom bar */
+    .mobilebar{
+      position:fixed;
+      bottom:0;
+      left:0;
+      right:0;
+      z-index:60;
+      display:none;
+      background: rgba(250,247,242,.92);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 12px;
+    }
+    .mobilebar .wrap{ display:flex; gap:10px; }
+    .mobilebar .btn{ flex:1; padding: 13px 14px; border-radius: 16px; }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .hero-card, .hero-image{ min-height: unset; }
+      .grid-4{ grid-template-columns: repeat(2, 1fr); }
+      .steps{ grid-template-columns: repeat(2, 1fr); }
+      .contact-grid{ grid-template-columns: 1fr; }
+      .price{ flex-direction:column; }
+      .navlinks{ display:none; }
+    }
+    @media (max-width: 560px){
+      .grid-4, .grid-3, .grid-2{ grid-template-columns: 1fr; }
+      .form-row{ grid-template-columns: 1fr; }
+      .navcta{ display:none; }
+      .mobilebar{ display:block; }
+      footer{ padding-bottom: 110px; }
+      .about-profile img{ width: 84px; height: 84px; }
+      .image-break{ padding: 14px 0 6px; }
+    }
+
+    .accent{ color: var(--dusty-rose); }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="nav" aria-label="Primary">
+        <a class="brand" href="#top">
+          <strong>Sharon V</strong>
+          <span>Wedding Officiant • Parma, Ohio</span>
+        </a>
+
+        <nav class="navlinks" aria-label="Sections">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="navcta">
+          <a class="btn btn-primary" href="#contact">Contact Me</a>
+          <a class="btn btn-secondary" href="#book">Book My Services</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-card">
+            <div>
+              <h1>
+                A Beautiful, Personalized Wedding Ceremony—
+                <span class="accent">Thoughtfully Officiated</span>
+              </h1>
+              <p class="subhead">
+                I’ll help you craft a ceremony that feels like you—flexible wording, warm guidance,
+                and a calm, confident presence on your big day.
+              </p>
+
+              <div class="badges" aria-label="Trust badges">
+                <span class="badge"><span class="dot" aria-hidden="true"></span> 5+ years experience</span>
+                <span class="badge">📍 Parma, OH</span>
+                <span class="badge">🚗 Up to 50 miles travel</span>
+                <span class="badge">💵 $200 officiant service</span>
+              </div>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#contact">Contact Me</a>
+                <a class="btn btn-secondary" href="#book">Book My Services</a>
+              </div>
+              <div class="microcopy">Fast replies. No pressure—just helpful info.</div>
+            </div>
+
+            <div class="meta" aria-label="Highlights">
+              <span>Weddings</span>
+              <span>Same-sex weddings</span>
+              <span>Vow renewals</span>
+              <span>Optional Reiki session</span>
+            </div>
+          </div>
+
+          <!-- Hero image: uses your file name exactly -->
+          <div class="hero-image" role="img" aria-label="Wedding ceremony hero image">
+            <img
+              src="sample_wedding_hero.png"
+              alt="Wedding ceremony scene with floral arch and guests"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="overlay">
+              <strong>Serving Parma & nearby areas</strong>
+              <p>Personalized ceremonies • Clear pricing • Professional & dignified</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section aria-label="Benefits">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>What you get</h2>
+            <p>Simple, supportive, and personal—so your ceremony feels authentic and memorable.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-4">
+          <div class="card">
+            <div class="checkline">
+              <div class="check" aria-hidden="true"></div>
+              <div>
+                <h3>A ceremony that reflects your story</h3>
+                <p>We’ll discuss the wording you want—then customize it together.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="checkline">
+              <div class="check" aria-hidden="true"></div>
+              <div>
+                <h3>Guidance + ceremony options</h3>
+                <p>Choose from clear ceremony formats and tailor them to your voice.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="checkline">
+              <div class="check" aria-hidden="true"></div>
+              <div>
+                <h3>A thoughtful keepsake (with lead time)</h3>
+                <p>Personalized laminated, spiral-bound ceremony booklet gift.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="checkline">
+              <div class="check" aria-hidden="true"></div>
+              <div>
+                <h3>Inclusive officiating</h3>
+                <p>Weddings, same-sex weddings, and vow renewals.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" aria-label="Services">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Services</h2>
+            <p>Choose exactly what you need—keep it simple, personal, and polished.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Officiant services</h3>
+            <div class="list">
+              <div class="item"><span class="check" aria-hidden="true"></span> Wedding ceremonies</div>
+              <div class="item"><span class="check" aria-hidden="true"></span> Same-sex wedding ceremonies</div>
+              <div class="item"><span class="check" aria-hidden="true"></span> Renewal of vows</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Optional wellness add-on</h3>
+            <p class="mini">If you’d like a calm, grounded start to the day.</p>
+            <div class="list">
+              <div class="item"><span class="check" aria-hidden="true"></span> Reiki session (in-home)</div>
+              <div class="item"><span class="check" aria-hidden="true"></span> 30 minutes • $40</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" aria-label="Pricing">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Simple, upfront pricing</h2>
+            <p>No surprises. Clear fees and straightforward next steps.</p>
+          </div>
+        </div>
+
+        <div class="price">
+          <div class="card big">
+            <div>
+              <h3>Wedding Officiant Service</h3>
+              <div class="money">$200</div>
+              <p class="mini">Professional officiating with personalized ceremony wording.</p>
+
+              <div class="meta">
+                <span>Cash accepted</span>
+                <span>Travel: up to 50 miles</span>
+                <span>Parma, Ohio</span>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-top:18px;">
+              <a class="btn btn-primary" href="#contact">Contact Me</a>
+              <a class="btn btn-secondary" href="#book">Book My Services</a>
+            </div>
+          </div>
+
+          <div class="card aside">
+            <h3>Reiki session (optional)</h3>
+            <div class="money" style="font-size:34px;">$40</div>
+            <p class="mini">30 minutes • In-home de-stress session.</p>
+
+            <div class="meta">
+              <span>Great for pre-wedding calm</span>
+              <span>Ask about availability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" aria-label="About">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>About Sharon</h2>
+            <p>Dignified, warm, and collaborative—so you feel confident from first message to “I do.”</p>
+          </div>
+        </div>
+
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="about-profile">
+              <!-- About image: uses your file name exactly -->
+              <img src="sharon.png" alt="Portrait of Sharon V" loading="lazy" decoding="async" />
+              <div class="text">
+                <h3 style="margin:0 0 8px;">My approach</h3>
+                <p>
+                  I aim to make your wedding a beautiful and memorable experience. We’ll collaborate on
+                  ceremony wording—starting with options you can customize—so your day feels heartfelt
+                  and truly yours. With enough lead time, I also provide a personalized laminated,
+                  spiral-bound ceremony booklet as a gift.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Affiliations (as listed)</h3>
+            <p class="mini">Displayed as an optional detail on the landing page:</p>
+            <div class="meta" style="margin-top:10px;">
+              <span>Christianity</span>
+              <span>Lutheranism</span>
+              <span>Protestantism</span>
+              <span>Spiritualism</span>
+              <span>Universal Life Church</span>
+              <span>Other</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" aria-label="Reviews">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Reviews</h2>
+            <p>Add testimonials here (this section is designed to look great even before you have them).</p>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <p class="quote">“[Add a short 1–2 sentence testimonial here.]”</p>
+            <div class="who">— Name, City</div>
+          </div>
+          <div class="card">
+            <p class="quote">“[Add a short 1–2 sentence testimonial here.]”</p>
+            <div class="who">— Name, City</div>
+          </div>
+          <div class="card">
+            <p class="quote">“[Add a short 1–2 sentence testimonial here.]”</p>
+            <div class="who">— Name, City</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;">
+          <div class="reviews-note">
+            <strong style="color:var(--ink);">No testimonials yet?</strong>
+            Add a “Request references” button or include 2–3 ceremony samples (permission-based).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE BREAK: sample_wedding_2.png between Reviews and How it works -->
+    <section class="image-break" aria-label="Wedding photo section">
+      <div class="container">
+        <div class="frame">
+          <img src="sample_wedding_2.png" alt="Wedding ceremony moment with officiant and couple" loading="lazy" decoding="async" />
+        </div>
+        <div class="caption">A calm, confident presence—so you can stay present and enjoy the moment.</div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" aria-label="How it works">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>How it works</h2>
+            <p>Clear steps, quick communication, and a ceremony you’ll feel proud of.</p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <h3>Reach out</h3>
+            <p>Share your date, location, and the vibe you want.</p>
+          </div>
+          <div class="step">
+            <h3>Quick consult</h3>
+            <p>We confirm details and choose your ceremony style.</p>
+          </div>
+          <div class="step">
+            <h3>Customize wording</h3>
+            <p>Add or remove anything until it feels just right.</p>
+          </div>
+          <div class="step">
+            <h3>Wedding day</h3>
+            <p>Professional delivery—calm, warm, and well-paced.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMAGE BREAK: rings.png between How it works and FAQ -->
+    <section class="image-break" aria-label="Wedding detail photo section">
+      <div class="container">
+        <div class="frame">
+          <img src="rings.png" alt="Wedding rings and vow book detail photo" loading="lazy" decoding="async" />
+        </div>
+        <div class="caption">Personal touches matter—your ceremony can be as traditional or as simple as you’d like.</div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-label="FAQ">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>FAQ</h2>
+            <p>Answers to the most common questions couples ask.</p>
+          </div>
+        </div>
+
+        <div class="grid" style="gap:10px;">
+          <details>
+            <summary>Do you officiate same-sex weddings?</summary>
+            <p>Yes—same-sex wedding ceremonies are offered.</p>
+          </details>
+
+          <details>
+            <summary>How far do you travel?</summary>
+            <p>Up to 50 miles from Parma, Ohio.</p>
+          </details>
+
+          <details>
+            <summary>What is your officiant fee?</summary>
+            <p>The listed wedding officiant service fee is $200.</p>
+          </details>
+
+          <details>
+            <summary>What payment methods do you accept?</summary>
+            <p>Cash is listed as the accepted payment method.</p>
+          </details>
+
+          <details>
+            <summary>Can we personalize the ceremony script?</summary>
+            <p>Yes—ceremony wording is collaborative, with options you can add to or subtract from.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="cta-band" aria-label="Final call to action">
+      <div class="container">
+        <div class="cta-wrap">
+          <div>
+            <h2>Ready for a ceremony that feels personal and memorable?</h2>
+            <p>Serving Parma, OH and surrounding areas (50-mile range).</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#contact">Contact Me</a>
+            <a class="btn btn-secondary" href="#book">Book My Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Booking -->
+    <section id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Contact Sharon</h2>
+            <p>Send a quick message and I’ll follow up with next steps.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <!-- Replace action="#" with your form provider endpoint (Formspree, Netlify Forms, etc.) -->
+            <form id="contactForm" action="#" method="post">
+              <div class="form-row">
+                <div>
+                  <label for="name">Your name</label>
+                  <input id="name" name="name" autocomplete="name" required placeholder="Jane & Alex" />
+                </div>
+                <div>
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="phone">Phone (optional)</label>
+                  <input id="phone" name="phone" autocomplete="tel" placeholder="(555) 555-5555" />
+                </div>
+                <div>
+                  <label for="date">Wedding date</label>
+                  <input id="date" name="date" type="date" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="city">Venue/City</label>
+                  <input id="city" name="city" required placeholder="Parma, OH (or nearby)" />
+                </div>
+                <div>
+                  <label for="type">Service type</label>
+                  <select id="type" name="type" required>
+                    <option value="" selected disabled>Select one…</option>
+                    <option>Wedding ceremony</option>
+                    <option>Same-sex wedding ceremony</option>
+                    <option>Renewal of vows</option>
+                    <option>Reiki session (optional add-on)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell me what you’re envisioning (tone, length, any special elements)…"></textarea>
+              </div>
+
+              <div class="hero-actions">
+                <button class="btn btn-primary" type="submit">Contact Me</button>
+                <a class="btn btn-secondary" href="#book">Book My Services</a>
+              </div>
+
+              <div class="hint" id="formHint">
+                Tip: connect this form to Formspree / Netlify Forms / your CRM. (This demo shows a confirmation message.)
+              </div>
+            </form>
+          </div>
+
+          <div class="card sidebox" id="book">
+            <h3>Booking details</h3>
+            <p class="mini">
+              Add your booking link here (Calendly/Acuity) or keep it as “next steps”.
+            </p>
+
+            <div class="list">
+              <div class="item"><span class="check" aria-hidden="true"></span> Officiant fee: <strong style="color:var(--ink);">$200</strong></div>
+              <div class="item"><span class="check" aria-hidden="true"></span> Travel range: <strong style="color:var(--ink);">50 miles</strong></div>
+              <div class="item"><span class="check" aria-hidden="true"></span> Payment: <strong style="color:var(--ink);">Cash</strong></div>
+              <div class="item"><span class="check" aria-hidden="true"></span> Optional Reiki: <strong style="color:var(--ink);">$40 / 30 min</strong></div>
+            </div>
+
+            <div style="margin-top:14px;">
+              <!-- Replace href="#" with your real booking link -->
+              <a class="btn btn-primary" href="#" aria-label="Book Sharon's services">Book My Services</a>
+              <p class="mini" style="margin-top:10px;">
+                Replace the button link with your booking URL.
+              </p>
+            </div>
+
+            <div class="meta" style="margin-top:14px;">
+              <span>Weddings</span><span>Vow renewals</span><span>Reiki</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="foot">
+          <div>
+            <strong style="font-family:'Cormorant Garamond',serif;color:var(--ink);font-size:18px;">Sharon V</strong><br>
+            Parma, Ohio • Travel within 50 miles
+          </div>
+          <div>
+            <div class="mini">© <span id="year"></span> • All rights reserved.</div>
+            <div class="mini">Built with Palette B + Cormorant Garamond / Montserrat.</div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile sticky bar -->
+  <div class="mobilebar" role="navigation" aria-label="Quick actions">
+    <div class="wrap">
+      <a class="btn btn-primary" href="#contact">Contact Me</a>
+      <a class="btn btn-secondary" href="#book">Book</a>
+    </div>
+  </div>
+
+  <script>
+    // Demo behavior: prevent form submission + show confirmation
+    const form = document.getElementById('contactForm');
+    const hint = document.getElementById('formHint');
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      hint.textContent = "Thanks! Your message is ready to send once you connect this form to a provider (Formspree/Netlify/CRM).";
+      hint.style.color = "#1F2933";
+    });
+  </script>
+</body>
+</html>
